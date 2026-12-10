@@ -1,0 +1,11 @@
+what is git?
+git is a version controll software system it is open source distributed software
+use to handle project of-scale very small to very large scale.
+
+what is version control?
+version control is a system  that track and manages changesbmade to files or
+project over the time like(changes,user,time,backup).
+
+what is github?
+ github is a cloud based platform or website used to host git repository it has all
+the features of git and allows sharing and collaboration.

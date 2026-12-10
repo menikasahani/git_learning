@@ -1,0 +1,7 @@
+git init- create a new and empty git repositry in current directory.
+
+clone- git clone create a complete local copy of an existing remote repositry on your computers.
+it download the entire project including files(readme) and its full version history(stored inside
+the hidden .git/folder) from github to ur local computer.
+
+this is a new change

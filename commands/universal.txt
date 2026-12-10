@@ -1,0 +1,15 @@
+ls- it returns list of items in the current directory.
+
+cd- change directory is used to change current directory.
+
+mkdir- create a new folder in current directory.
+
+touch- create a new file in current directory.
+
+rm- it is use to delete file
+
+rm -r- it is use to delete folders.
+
+mv- it is use to rename file or folder
+
+ls -a- it is used to show all visible and hidden files/folders.
